@@ -1,0 +1,10 @@
+# 所有文本文件自动处理，但优先使用 LF
+* text=auto eol=lf
+
+# 或者针对 SVG 文件强制使用 LF（SVG 本质是 XML 文本，LF 更通用）
+*.svg text eol=lf
+
+# 确保二进制文件不被转换
+*.png binary
+*.jpg binary
+*.gif binary

@@ -1,0 +1,8 @@
+<% var total = page.posts.length %>
+<% var per_page = (config.tag_generator && config.tag_generator.per_page) || config.per_page || 10 %>
+
+<div class="page-hd">
+    <%= page.tag %>
+    <small>(<%= page.total > 1 ? (page.total - 1) * per_page + total : total %>)</small>
+</div>
+<%- partial('archive') %>
