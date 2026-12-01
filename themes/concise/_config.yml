@@ -35,9 +35,7 @@ baidu:
   id: 7655bbc8fe60302eb3ff0108b4652744
 # 广告
 adsense:
-    google_ad_client: ca-pub-8628134120176558
-    google_ad_slot: 8916149064
-    baidu_ad_id: false
+    ad_id: ca-pub-8628134120176558
 
 # Miscellaneous
 rss: /atom.xml

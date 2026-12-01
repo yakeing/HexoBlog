@@ -12,7 +12,7 @@ abbrlink:
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/f3a0-kcaeqzx7870952.jpg)
 
-　　来源：极客公园
+　　来源：[极客公园]
 
 　　摘要：从熟悉的搜索逐渐延伸到新的服务，意味着百度从买卖流量的轻松生意，转身进入了复杂度更高的产业，并在产业的纵深处不断深挖。
 
