@@ -2,14 +2,24 @@
     <p>&copy;<%- date(Date.now(), 'YYYY') %> <i class="icon-heart heart vm"></i> <b><%= config.author %></b> | <%= _p('powered_by', 'Hexo') %> | <%= __('theme_by') %>: Concise </p>
     <% if( theme.baidu && theme.baidu.id ) { %>
     <script>
-        var _hmt = _hmt || [];
-        (function () {
-            var hm = document.createElement("script");
-            hm.src = "https://hm.baidu.com/hm.js?<%= theme.baidu.id %>";
-            hm.async = true;
-            var s = document.getElementsByTagName("script");
+    var _hmt = _hmt || [];
+    (function () {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?<%= theme.baidu.id %>";
+        hm.async = true;
+        // 安全地获取插入位置
+        var s = document.currentScript || document.getElementsByTagName('script')[0];
+        if (s && s.parentNode) {
+            // 如果找到了参考脚本，插入到它前面（保持原有逻辑）
             s.parentNode.insertBefore(hm, s);
-        })();
+        } else {
+            // 如果没有找到参考脚本（例如这是唯一脚本或执行时机特殊），追加到 head
+            var head = document.head || document.documentElement.firstChild;
+            if (head) {
+                head.appendChild(hm);
+            }
+        }
+    })();
     </script>
     <% } %>
 </footer>
