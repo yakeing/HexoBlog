@@ -5,7 +5,7 @@ tags:
   - "巴菲特"
   - "股票"
 categories:
-  - "互联网"
+  - "新闻"
 abbrlink:
 ---
 
