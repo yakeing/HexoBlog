@@ -11,7 +11,7 @@ abbrlink:
 
 我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会上通过评审，列入人类非物质文化遗产代表作名录。至此，我国共有46个项目列入联合国教科文组织非遗名录、名册，总数居世界第一。
 
-![img](https://p0.ssl.img.360kuai.com/dmfd/__60/t11508c75c8724c2bd630752df6.webp)
+![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261202-854c8538.jpeg)
 
 新华社记者 周密 摄
 
