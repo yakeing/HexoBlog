@@ -11,13 +11,13 @@ abbrlink:
 
 > 马来西亚航空公司MH370航班失踪12年后，搜寻行动将于12月6日重启。乘客及机组人员家属期盼新一轮的搜寻能有结果，解开多年谜团。
 
-![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261206-zzwosdffo.jpg)
-
 联合早报援引马来西亚媒体消息称，海底勘探公司“海洋无限”（Ocean Infinity）周日（12月6日）会再次在印度洋展开搜寻行动。
 
-MH370航班高级空服员旺苏艾德的52岁妻子努莱拉告诉媒体，她已接获马航家庭支援中心的电邮通知，获悉搜寻工作即将重启。
+![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261206-zzwosdffo.jpg)
 
 <!--more-->
+
+MH370航班高级空服员旺苏艾德的52岁妻子努莱拉告诉媒体，她已接获马航家庭支援中心的电邮通知，获悉搜寻工作即将重启。
 
 她5日受访时说，尽管客机已失踪12年，但仍有公司愿意继续搜寻，是一项积极的举措。“如果能找到客机残骸，就能解答我们多年来的疑问。”
 
