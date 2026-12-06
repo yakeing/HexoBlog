@@ -30,10 +30,11 @@ links:
 git_commit:
   enable: true
 
-# 百度统计
+# 百度
 baidu:
-  id: 7655bbc8fe60302eb3ff0108b4652744
+  tongji_id: 7655bbc8fe60302eb3ff0108b4652744
   site_verification: codeva-O7a3gQBmI9
+  search_domain: yake.js.org
 
 # 广告
 adsense:
