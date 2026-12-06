@@ -78,13 +78,3 @@ abbrlink:
 　　赵占领表示，平台对于用户的侵权行为一般遵循通知删除规则处理，即如果对于权利人的侵权通知不及时采取删除等措施，则对损害扩大部分承担连带责任。但是，如果平台对于用户发布的侵权视频存在明知或应知情形时，比如存在编辑、修改、推荐等行为，也应对此承担连带责任。
 
 　　“平台应该及时出来侵权投诉，同时也应该主动采取更多措施，打击这种明星高仿号。建议用户理性追星，同时，对于所关注的账号，需要核实是否是明星本人开设，直播等相关行为是否系明星本人所为，以防上当受骗。一旦上当受骗，可以及时向公安机关报案。”赵占领说。
-
-<!--article_adlist[
-
-![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/a603-kcaeqzx9542269.png)
-
-]article_adlist--><!--article_adlist[
-
-![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/cbe0-kcaeqzx9542342.jpg)
-
-]article_adlist-->

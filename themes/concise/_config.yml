@@ -33,6 +33,8 @@ git_commit:
 # 百度统计
 baidu:
   id: 7655bbc8fe60302eb3ff0108b4652744
+  site_verification: codeva-O7a3gQBmI9
+
 # 广告
 adsense:
     ad_id: ca-pub-8628134120176558

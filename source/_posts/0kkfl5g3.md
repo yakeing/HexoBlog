@@ -8,9 +8,7 @@ tags:
 categories:
   - "互联网"
 abbrlink:
----
-
-来源：上海证券报　　
+---　
 
 　　互联网巨头的布局真是连一个角落都不放过。
 
@@ -53,3 +51,5 @@ abbrlink:
 　　值得一提的是，字节跳动还在今年7月与上市公司中文在线签署合作协议。据中文在线披露，双方将在音频作品授权、内容共建，主播生态联合打造，数字版权及知名 IP 作品授权等进行合作。
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/7e75-kcpxnwv5097427.jpg)
+
+来源：上海证券报　

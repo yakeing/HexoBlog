@@ -15,6 +15,7 @@ abbrlink:
 　　特别说明：下述几类产品的外包装上暂不配备防伪封条——amiibo™、实体游戏卡带、游戏兑换卡、Joy-Con™腕带、Joy-Con 方向盘、Nintendo Switch 便携包。
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/092e-kcieywa4174002.jpg)
+
 完好的封条状态
 
 　　IT之家获悉，这款防伪封条是一种经过特殊处理的 “一次性防伪封条”，由纯白色的底色和蓝色的 “Tencent 腾讯”logo 组成。想要打开产品外包装，必须先揭开或割断它。当揭开这个封条之后，你会发现，封条的底色从纯白变成了印有高密度排列的镂空水印样式，并且无论怎样尝试，都无法将这个封条还原成没有揭开之前的样子。这就是 “一次性防伪封条”的防伪方式。
