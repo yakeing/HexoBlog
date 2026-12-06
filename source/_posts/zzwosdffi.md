@@ -5,7 +5,7 @@ tags:
   - "南天门计划"
   - "AI"
 categories:
-  - "新闻"
+  - "人工智能"
 abbrlink:
 ---
 

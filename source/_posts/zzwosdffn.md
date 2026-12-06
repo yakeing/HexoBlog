@@ -5,7 +5,7 @@ tags:
   - "比尔·盖茨"
   - "AI"
 categories:
-  - "新闻"
+  - "人工智能"
 abbrlink:
 ---
 
