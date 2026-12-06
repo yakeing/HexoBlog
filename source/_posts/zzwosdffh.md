@@ -13,6 +13,7 @@ abbrlink:
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261205-zzwosdffh.jpg)
 
+<!--more-->
 
 “经常遇到老同学给我说，钟南山原创的黑指甲（药），一涂就好，这个时候我就感受到AI的危害了，我讲话的声音、样子、表情、讲话的口气都被它复制下来。但是这个东西不是我研发的，我连知道都不知道。”钟南山说，这类AI伪造会对个人，乃至技术无序发展对人类带来什么样的影响，需要关注。
 
