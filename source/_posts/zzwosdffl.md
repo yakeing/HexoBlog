@@ -13,6 +13,8 @@ abbrlink:
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261206-zzwosdffl.jpg)
 
+<!--more-->
+
 目前北京已发布暴雪蓝色预警和道路结冰黄色预警。地表温度低于0℃，夜间路面易结冰。下班路上，请您一定慢行，注意安全。
 
 来源：北京新闻

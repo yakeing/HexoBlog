@@ -13,6 +13,8 @@ abbrlink:
 
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261206-zzwosdffn.jpg)
 
+<!--more-->
+
 报道称，长期以来，盖茨一直是科技界乐观派代表人物之一，但近年来，他愈发频繁地就AI风险发出警示。盖茨警告称，AI取得突破性进展的速度，已超出政府和社会的应对能力。
 “如果未来几年里，有哪一周没有重大网络安全事件登上新闻，那我会感到非常惊讶。”盖茨表示。
 
