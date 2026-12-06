@@ -2,12 +2,15 @@
     <div id="aside-mask" class="aside-mask"></div>
     <div id="aside-inner" class="aside-inner">
     <!-- %- search_form({button: '<i class="icon-search-stroke"></i>'}) % -->
-    <form action="http://zhannei.baidu.com/cse/site" method="get" target="_blank" accept-charset="UTF-8" class="search-form">
+    <form action="https://zhannei.baidu.com/cse/site" method="get" target="_blank" accept-charset="UTF-8" class="search-form">
       <input type="search" name="q" class="search-form-input" placeholder="Search">
       <button type="submit" class="search-form-submit">
         <i class="icon-search-stroke"></i>
       </button>
-      <input type="hidden" name="cc" value="yake.js.org">
+      <input type="hidden" name="cc" value="<%= config.url %>">
+      <input type="hidden" name="click" value="1">
+      <input type="hidden" name="s" value="">
+      <input type="hidden" name="nsid" value="">
     </form>
         <% var t = null %>
         <% if( is_post() ) { %>
