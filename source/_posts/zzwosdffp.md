@@ -19,7 +19,6 @@ abbrlink:
 
   海军新闻发言人介绍，珠海是我国经济特区，是改革开放的前沿城市，也是粤港澳大湾区重要节点城市，建设发展成就有目共睹，值得以此舰命名为承载，勇立潮头、奋勇搏击、名扬万里。
 
-
 ![img](https://cdn.jsdelivr.net/gh/yakeing/Documentation@main/Hexo/images/261206-zzwosdffp.jpg)
 
 
