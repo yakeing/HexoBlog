@@ -87,7 +87,7 @@ deploy:
   type: git
   repo: https://github.com/yakeing/HexoBlog.git
   branch: gh-pages
-  message: Auto update
+  message: "Auto Update: {{ now('YYYY-MM-DD HH:mm:ss') }}"
 
 # 路径插件
 abbrlink:
